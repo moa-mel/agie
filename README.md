@@ -12,8 +12,9 @@
 
 Agie helps small merchants build a verifiable sales history, demonstrate creditworthiness and access working-capital loans repaid from future sales — using real Fiber Network testnet payments and CKB-anchored receipt commitments.
 
-Frontend github:https://github.com/moa-mel/agie-frontend
-Backend Github:https://github.com/moa-mel/agie-backend
+Frontend github: https://github.com/moa-mel/agie-frontend
+Backend Github: https://github.com/moa-mel/agie-backend
+Deployed Link: https://agie-frontend-5sen.onrender.com
 
 **[Hosted product (placeholder)](https://agie.example.com)** ·
 **[Video demonstration (placeholder)](https://www.youtube.com/watch?v=DEMO_VIDEO_ID)** ·
