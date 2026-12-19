@@ -14,10 +14,11 @@ Agie helps small merchants build a verifiable sales history, demonstrate creditw
 
 Frontend github: https://github.com/moa-mel/agie-frontend
 Backend Github: https://github.com/moa-mel/agie-backend
+Relayer Github: https://github.com/moa-mel/agie-relayer
 Deployed Link: https://agie-frontend-5sen.onrender.com
 
 **[Hosted product (placeholder)](https://agie.example.com)** ·
-**[Video demonstration (placeholder)](https://www.youtube.com/watch?v=DEMO_VIDEO_ID)** ·
+**[Video demonstration (placeholder)](https://youtu.be/KYdNuCRtZEI)** ·
 **[How it works](#how-agie-works)** ·
 **[Technical breakdown](#technical-breakdown)** ·
 **[Deployment](DEPLOYMENT.md)**
